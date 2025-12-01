@@ -18,5 +18,5 @@ DAYS_DIR = "days"
 # Headers
 HEADERS = {
     "Cookie": f"session={SESSION_COOKIE}",
-    "User-Agent": "YourScriptNameHere (contact@example.com)"
+    "User-Agent": "1439540 Fetch LeaderBoard Automation Script - github.com/reycardo/adc_leaderboard"
 }
